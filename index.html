@@ -1,0 +1,200 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=ad830797-218c-45e3-af82-bc5fd2ddd8d7
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AM Premium Activator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Background Layering -->
+  <div class="bg-canvas">
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+    <div class="bg-noise"></div>
+  </div>
+
+  <header>
+    <div class="header-wrap">
+      <div class="logo">
+        <span class="logo-mark">◆</span>
+        <span class="logo-name">Alight<span class="logo-highlight">Motion</span></span>
+      </div>
+      <span class="header-tag">Generator</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- ── STATS BAR ── -->
+    <div class="stats-row">
+      <div class="stat-card" data-stat="views">
+        <div class="stat-inner">
+          <div class="stat-ico">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zm0 12.5c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8a3 3 0 100 6 3 3 0 000-6z"></path></svg>
+          </div>
+          <div>
+            <div class="stat-num" id="sv">0</div>
+            <div class="stat-lbl">Kunjungan</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stat-card" data-stat="acts">
+        <div class="stat-inner">
+          <div class="stat-ico">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+          </div>
+          <div>
+            <div class="stat-num" id="sa">0</div>
+            <div class="stat-lbl">Aktivasi</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stat-card" data-stat="success">
+        <div class="stat-inner">
+          <div class="stat-ico">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"></path></svg>
+          </div>
+          <div>
+            <div class="stat-num" id="ss">0</div>
+            <div class="stat-lbl">Berhasil</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stat-card" data-stat="fail">
+        <div class="stat-inner">
+          <div class="stat-ico">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+          </div>
+          <div>
+            <div class="stat-num" id="sf">0</div>
+            <div class="stat-lbl">Gagal</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── ACTIVATOR CARD ── -->
+    <div class="card premium-glass">
+      
+      <!-- Step Rail -->
+      <div class="step-rail">
+        <div class="step-node active" id="sn1">
+          <div class="step-bubble" id="sb1">1</div>
+          <div class="step-label">Data Akun</div>
+        </div>
+        <div class="step-track" id="st1"></div>
+        <div class="step-node" id="sn2">
+          <div class="step-bubble" id="sb2">2</div>
+          <div class="step-label">Verifikasi</div>
+        </div>
+        <div class="step-track" id="st2"></div>
+        <div class="step-node" id="sn3">
+          <div class="step-bubble" id="sb3">3</div>
+          <div class="step-label">Selesai</div>
+        </div>
+      </div>
+
+      <!-- ─ STEP 1 ─ -->
+      <div class="panel active" id="p1">
+        <div class="panel-head">
+          <h2>Masukkan Email Kamu</h2>
+          <p>Otentikasi aman untuk aktivasi Akun Premium</p>
+        </div>
+
+        <div class="field">
+          <label>Email Akses</label>
+          <div class="input-shell">
+            <svg class="field-ico" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"></path></svg>
+            <input type="email" id="inp-email" placeholder="contoh@gmail.com">
+          </div>
+        </div>
+
+        <div class="field">
+          <label>
+            Order ID / Referensi
+            <span class="badge-opt">Opsional</span>
+          </label>
+          <div class="input-shell">
+            <svg class="field-ico" viewBox="0 0 24 24" fill="currentColor"><path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2h-1V1h-2zm3 18H5V8h14v11z"></path></svg>
+            <input type="text" id="inp-order" placeholder="Kosongkan untuk default">
+          </div>
+        </div>
+
+        <div class="err-box" id="err1"></div>
+
+        <button class="btn-main glow-fx" id="btn1" onclick="sendLink()">
+          <span>Kirim Tautan Verifikasi</span>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"></path></svg>
+        </button>
+      </div>
+
+      <!-- ─ STEP 2 ─ -->
+      <div class="panel" id="p2">
+        <div class="panel-head">
+          <h2>Otentikasi Token</h2>
+          <p>Tempel Magic Link dari kotak masuk Anda</p>
+        </div>
+
+        <div class="notice-box" id="notice-email"></div>
+
+        <div class="field">
+          <label>Magic Link Token</label>
+          <div class="input-shell">
+            <svg class="field-ico top-ico" viewBox="0 0 24 24" fill="currentColor"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9a2 2 0 110-4 2 2 0 010 4zm-3-9V6a3 3 0 016 0v2H9z"></path></svg>
+            <textarea id="inp-magic" placeholder="Tempel URL verifikasi di sini..."></textarea>
+          </div>
+        </div>
+
+        <div class="err-box" id="err2"></div>
+
+        <div class="btn-pair">
+          <button class="btn-ghost" onclick="goStep(1)">Batal</button>
+          <button class="btn-main glow-fx" id="btn2" onclick="verifyAndActivate()">
+            <span>Aktivasi Sekarang</span>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"></path></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- ─ STEP 3 ─ -->
+      <div class="panel" id="p3">
+        <div class="success-ring">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"></path></svg>
+        </div>
+        <div class="success-text">
+          <h2>Sistem Terotorisasi</h2>
+          <p>Premium telah berhasil diaktifkan pada akun ini.</p>
+        </div>
+        <div class="terminal" id="term-log"></div>
+        <button class="btn-ghost w-full mt-4" onclick="resetAll()">
+          Buat Sesi Baru
+        </button>
+      </div>
+
+      <!-- Loading veil -->
+      <div class="veil" id="veil">
+        <div class="spinner-premium"></div>
+        <div class="veil-txt-premium" id="veil-txt">Menghubungkan ke Server...</div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>Created by FebzTzy • Since 2025</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+
+
+<script async="" src="js/hud.js" data-nf-variant="public" data-netlify-site-id="ad830797-218c-45e3-af82-bc5fd2ddd8d7" data-app-host="app.netlify.com" data-account-tier="free"></script>
+</body></html>
